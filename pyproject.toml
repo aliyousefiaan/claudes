@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claudes"
+version = "0.1.0"
+description = "Run Claude Code on several accounts, see their usage, and switch account at a usage limit or a refusal"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Private :: Do Not Upload",
+]
+
+[project.scripts]
+claudes = "claudes:entry"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["claudes"]
